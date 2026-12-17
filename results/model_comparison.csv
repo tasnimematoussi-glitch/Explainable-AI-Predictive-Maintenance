@@ -1,0 +1,5 @@
+,Accuracy,Precision,Recall,F1,ROC-AUC
+Dummy,0.967,0.0,0.0,0.0,0.5
+Logistic Regression,0.849,0.169,0.909,0.284,0.95
+Random Forest,0.992,0.892,0.879,0.885,0.985
+XGBoost,0.989,0.824,0.848,0.836,0.987
